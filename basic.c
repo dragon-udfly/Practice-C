@@ -9,5 +9,7 @@ int main()
         for basic C Program
     */
     printf("Hello world!");
+
+    printf("\n My name is \"Clang\"\n");
     return 0;
 }
