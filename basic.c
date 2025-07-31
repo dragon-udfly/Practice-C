@@ -11,5 +11,6 @@ int main()
     printf("Hello world!");
 
     printf("\n My name is \"Clang\"\n");
+    printf("A\\9 road.\n");
     return 0;
 }
