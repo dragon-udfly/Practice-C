@@ -7,5 +7,10 @@ int main()
 
     printf("Remainder (%d %% %d): %d\n", values1, values2, (values1 % values2));
     printf("Remainder (%d %% %d): %d\n", values2, values1, (values2 % values1));
+
+    printf("Post Increment: \n");
+    printf("Value: %d\n", values1);
+    printf("Value during post increment: %d\n", ++values1);
+    printf("Value after post increment: %d\n", values1);
     return 0;
 }
