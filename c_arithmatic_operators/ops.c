@@ -12,5 +12,10 @@ int main()
     printf("Value: %d\n", values1);
     printf("Value during post increment: %d\n", ++values1);
     printf("Value after post increment: %d\n", values1);
+
+    printf("Pre Increment: \n");
+    printf("Value: %d\n", values2);
+    printf("Value during pre increment: %d\n", values2++);
+    printf("Value after pre increment: %d\n", values2);
     return 0;
 }
